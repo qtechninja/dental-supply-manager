@@ -1,0 +1,19 @@
+{
+  "name": "Dental Supply Manager",
+  "slug": "dental-supply-manager",
+  "created_at": "2026-07-03T17:45:27.776Z",
+  "stack": {
+    "frontend": "React + Vite + Tailwind CSS",
+    "backend": "Node.js + Express",
+    "database": "SQLite",
+    "testing": "Playwright",
+    "deployment": "Render"
+  },
+  "urls": {
+    "frontend_local": "http://localhost:5173",
+    "backend_local": "http://localhost:3001",
+    "frontend_prod": "https://dental-supply-manager-web.onrender.com",
+    "backend_prod": "https://dental-supply-manager-api.onrender.com"
+  },
+  "status": "scaffolded"
+}
